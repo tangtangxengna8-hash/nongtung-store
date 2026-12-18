@@ -1,1 +1,314 @@
 
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NONGTUNG STORE ♡</title>
+<meta name="theme-color" content="#fff0f6">
+<link href="https://fonts.googleapis.com/css2?family=Itim&family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink:#f3a5c4;
+  --deep:#d96d9c;
+  --light:#fff0f6;
+  --cream:#fffaf5;
+  --text:#765264;
+  --white:#ffffff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--cream);
+  color:var(--text);
+  font-family:'Kanit',sans-serif;
+  overflow-x:hidden;
+}
+button,a{font:inherit}
+a{text-decoration:none;color:inherit}
+header{
+  position:sticky;top:0;z-index:20;
+  background:#fffaf5ee;
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid #f8dce8;
+}
+.nav{
+  max-width:1050px;margin:auto;padding:14px 20px;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:12px;
+}
+.logo{
+  font-family:'Itim',cursive;font-size:24px;
+  color:var(--deep);font-weight:bold;
+}
+.logo span{font-size:12px;display:block;letter-spacing:3px}
+.menu{display:flex;gap:18px;flex-wrap:wrap;font-size:13px}
+.menu a:hover{color:var(--deep)}
+.hero{
+  max-width:1050px;margin:35px auto;padding:25px 20px;
+}
+.hero-card{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#ffe2ed,#fff3f7,#fcebdc);
+  border:2px solid white;border-radius:32px;
+  padding:65px 25px;text-align:center;
+  box-shadow:0 12px 35px #e9a8c522;
+}
+.tag{
+  display:inline-block;background:white;color:var(--deep);
+  padding:7px 17px;border-radius:30px;font-size:12px;
+  box-shadow:0 3px 10px #d96d9c22;
+}
+.hero h1{
+  font-family:'Itim',cursive;font-size:clamp(38px,8vw,66px);
+  color:#d66e9d;margin:18px 0 8px;
+}
+.hero p{font-size:14px;line-height:2}
+.btn{
+  display:inline-block;border:0;cursor:pointer;
+  background:var(--deep);color:white;
+  padding:12px 25px;border-radius:30px;
+  margin:8px 5px;box-shadow:0 5px 12px #d96d9c33;
+  transition:.2s;
+}
+.btn:hover{transform:translateY(-3px)}
+.btn.white{background:white;color:var(--deep)}
+.section{
+  max-width:1000px;margin:65px auto;padding:0 20px;
+  scroll-margin-top:90px;
+}
+.heading{text-align:center;margin-bottom:28px}
+.heading h2{font-family:'Itim',cursive;color:var(--deep);font-size:35px;margin:0}
+.heading p{font-size:13px;color:#aa8999}
+.about{
+  background:white;border:1px solid #f8dce8;
+  border-radius:25px;padding:30px;text-align:center;
+  line-height:2;box-shadow:0 8px 25px #e9a8c515;
+}
+.grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:17px;
+}
+.product{
+  background:white;border:1px solid #f8dce8;
+  border-radius:22px;padding:22px 14px;text-align:center;
+  box-shadow:0 5px 18px #e9a8c515;
+  transition:.2s;
+}
+.product:hover{transform:translateY(-5px)}
+.product .emoji{font-size:38px}
+.product h3{font-size:15px;margin:12px 0 5px}
+.product p{font-size:12px;color:#a88c9b}
+.product .price{color:var(--deep);font-weight:600}
+.info{
+  background:white;border:1px solid #f8dce8;
+  border-radius:22px;padding:24px;line-height:2;
+  font-size:14px;
+}
+.review{
+  background:white;border:1px solid #f8dce8;
+  border-radius:20px;padding:20px;text-align:center;
+}
+.stars{color:#f4b64d;font-size:21px}
+.contact{text-align:center;background:#ffeaf2;border-radius:25px;padding:35px 20px}
+footer{text-align:center;padding:35px 15px;font-size:12px;color:#b28b9f}
+.float{
+  position:fixed;pointer-events:none;z-index:30;
+  animation:rise 5s linear forwards;
+}
+@keyframes rise{
+  0%{transform:translateY(0) rotate(0);opacity:0}
+  15%{opacity:.8}
+  100%{transform:translateY(-110vh) rotate(35deg);opacity:0}
+}
+@media(max-width:650px){
+  .nav{align-items:flex-start;flex-direction:column}
+  .menu{gap:13px;font-size:12px}
+  .hero-card{padding:50px 15px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .section{margin:48px auto}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav class="nav">
+    <a href="#home" class="logo">
+      ♡ NONGTUNG STORE
+      <span>かわいい ONLINE SHOP</span>
+    </a>
+    <div class="menu">
+      <a href="#home">HOME</a>
+      <a href="#about">ABOUT</a>
+      <a href="#menu">MENU</a>
+      <a href="#tos">TOS</a>
+      <a href="#review">REVIEW</a>
+      <a href="#contact">CONTACT</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-card">
+    <span class="tag">୨୧ WELCOME TO OUR LITTLE SHOP ୨୧</span>
+    <h1>NONGTUNG STORE</h1>
+    <p>
+      Thank you for visiting our little shop ♡<br>
+      ร้านค้าออนไลน์เล็ก ๆ ที่ตั้งใจดูแลลูกค้าทุกคน
+    </p>
+    <a href="#menu" class="btn">♡ EXPLORE MENU</a>
+    <a href="#contact" class="btn white">CONTACT US</a>
+    <p style="margin-top:22px">✿ ｡ﾟ･ ｡ﾟ･ ୨୧ ･ﾟ｡ ･ﾟ｡ ✿</p>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="heading">
+    <h2>♡ ABOUT US ♡</h2>
+    <p>ยินดีต้อนรับเข้าสู่บ้านน้องตัง</p>
+  </div>
+  <div class="about">
+    <div style="font-size:42px">🎀 🧸 🌷</div>
+    <h3 style="color:#d96d9c">NONGTUNG STORE</h3>
+    ร้านค้าออนไลน์ที่พร้อมให้บริการด้วยความใส่ใจ<br>
+    ขอบคุณลูกค้าทุกคนที่สนับสนุนร้านของเรา<br>
+    <b>Thank you for supporting us ♡</b>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="heading">
+    <h2>♡ OUR MENU ♡</h2>
+    <p>เลือกชมสินค้าและบริการของเรา</p>
+  </div>
+  <div class="grid">
+    <div class="product">
+      <div class="emoji">▶️</div>
+      <h3>YouTube Premium</h3>
+      <p>บริการ YouTube Premium</p>
+      <div class="price">สอบถามราคา</div>
+    </div>
+    <div class="product">
+      <div class="emoji">🍿</div>
+      <h3>Netflix</h3>
+      <p>บริการรับชมความบันเทิง</p>
+      <div class="price">สอบถามราคา</div>
+    </div>
+    <div class="product">
+      <div class="emoji">🎨</div>
+      <h3>Canva Pro</h3>
+      <p>เครื่องมือสร้างสรรค์ผลงาน</p>
+      <div class="price">สอบถามราคา</div>
+    </div>
+    <div class="product">
+      <div class="emoji">🎬</div>
+      <h3>iQIYI</h3>
+      <p>บริการรับชมซีรีส์</p>
+      <div class="price">สอบถามราคา</div>
+    </div>
+    <div class="product">
+      <div class="emoji">📺</div>
+      <h3>MONOMAX</h3>
+      <p>บริการความบันเทิง</p>
+      <div class="price">สอบถามราคา</div>
+    </div>
+    <div class="product">
+      <div class="emoji">💗</div>
+      <h3>Other Services</h3>
+      <p>บริการอื่น ๆ ของทางร้าน</p>
+      <div class="price">สอบถามแอดมิน</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="tos">
+  <div class="heading">
+    <h2>♡ TERMS OF SERVICE ♡</h2>
+    <p>ข้อตกลงการใช้บริการ</p>
+  </div>
+  <div class="info">
+    ୨୧ กรุณาอ่านรายละเอียดก่อนสั่งซื้อ<br>
+    ୨୧ ตรวจสอบสินค้าและระยะเวลาให้เรียบร้อย<br>
+    ୨୧ กรุณาเก็บหลักฐานการสั่งซื้อไว้<br>
+    ୨୧ หากพบปัญหา กรุณาติดต่อแอดมิน<br>
+    ୨୧ โปรดปฏิบัติตามเงื่อนไขของสินค้าแต่ละประเภท
+  </div>
+</section>
+
+<section class="section" id="queue">
+  <div class="heading">
+    <h2>♡ ORDER QUEUE ♡</h2>
+    <p>สถานะการให้บริการ</p>
+  </div>
+  <div class="info" style="text-align:center">
+    🎀 กรุณาติดต่อแอดมินเพื่อตรวจสอบคิว<br>
+    <b style="color:#d96d9c">ADMIN IS READY TO HELP YOU ♡</b>
+  </div>
+</section>
+
+<section class="section" id="review">
+  <div class="heading">
+    <h2>♡ CUSTOMER REVIEW ♡</h2>
+    <p>ความประทับใจจากลูกค้าของเรา</p>
+  </div>
+  <div class="grid">
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>ขอบคุณที่สนับสนุนร้านนะคะ ♡</p>
+      <small>Customer</small>
+    </div>
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>ขอบคุณสำหรับทุกการอุดหนุนค่ะ</p>
+      <small>Customer</small>
+    </div>
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>Thank you so much!</p>
+      <small>Customer</small>
+    </div>
+  </div>
+  <p style="text-align:center;font-size:12px;color:#b28b9f">
+    * รีวิวข้างต้นเป็นตัวอย่างสำหรับออกแบบหน้าเว็บ
+  </p>
+</section>
+
+<section class="section" id="contact">
+  <div class="contact">
+    <div style="font-size:40px">💌</div>
+    <h2 style="font-family:Itim;color:#d96d9c">LET'S TALK!</h2>
+    <p>สนใจสินค้าหรือมีข้อสงสัย ติดต่อเราได้เลย</p>
+    <a class="btn" href="https://x.com/033sdycc" target="_blank">
+      ♡ CONTACT @033sdycc
+    </a>
+  </div>
+</section>
+</main>
+
+<footer>
+  ♡ NONGTUNG STORE ♡<br>
+  Made with love ୨୧<br>
+  © 2026 All Rights Reserved
+</footer>
+
+<script>
+function createFloat(){
+  const el=document.createElement('div');
+  el.className='float';
+  el.textContent=['♡','✦','୨୧','✿','☆'][Math.floor(Math.random()*5)];
+  el.style.left=Math.random()*100+'vw';
+  el.style.bottom='-30px';
+  el.style.fontSize=(14+Math.random()*16)+'px';
+  el.style.color=['#ee9dbd','#e9b6d0','#d8a6c7'][Math.floor(Math.random()*3)];
+  document.body.appendChild(el);
+  setTimeout(()=>el.remove(),5000);
+}
+setInterval(createFloat,650);
+</script>
+
+</body>
+</html>
